@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivan Valenzuela | Data & Looker Engineer</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #f8fafc;
+            --accent-color: #38bdf8;
+            --secondary-bg: #1e293b;
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: var(--accent-color);
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            border-left: 4px solid var(--accent-color);
+            padding-left: 15px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .job, .education-item {
+            background: var(--secondary-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+        }
+
+        .job-header, .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--accent-color);
+        }
+
+        .company {
+            font-style: italic;
+            color: #cbd5e1;
+        }
+
+        .date {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: var(--secondary-bg);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .skill-category strong {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--border-color);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin: 2px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 600px) {
+            .job-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Ivan Valenzuela</h1>
+        <div class="contact-info">
+            Mexico | [cite_start]<a href="mailto:ivanvalenzuela23@outlook.com">ivanvalenzuela23@outlook.com</a> [cite: 1, 2]<br>
+            Phone: (+52) 229-320-1847 | [cite_start]LinkedIn: <a href="https://linkedin.com/in/ivan-valenzuela23">ivan-valenzuela23</a> [cite: 2]
+        </div>
+    </header>
+
+    <section id="experience">
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">Vendor/Data Engineering - Google's Extended Workforce</span>
+                <span class="date">Apr 2025 - Present</span>
+            </div>
+            [cite_start]<div class="company">GlobalLogic, Mexico (Remote) [cite: 4, 5, 6]</div>
+            <ul>
+                [cite_start]<li>Monitor, troubleshoot, and reprocess BigQuery data pipelines; trigger and validate changes using Python[cite: 7].</li>
+                [cite_start]<li>Modify pipeline definitions to add new data tracking, fields, and aggregations[cite: 8].</li>
+                [cite_start]<li>Perform data analysis to ensure correctness and validate SQL queries in BigQuery and Plx[cite: 9, 10].</li>
+                [cite_start]<li>Support and modify dashboards with Compute and Storage metadata of BigQuery[cite: 11].</li>
+                [cite_start]<li>Provide user support for data-related requests and feature enhancements[cite: 12].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">Vendor/Looker Engineer - Google's Extended Workforce</span>
+                <span class="date">Sep 2024 - Mar 2025</span>
+            </div>
+            [cite_start]<div class="company">GlobalLogic, Mexico (Remote) [cite: 13, 14, 15]</div>
+            <ul>
+                [cite_start]<li>Developed and released Looker Blocks in the Official Looker Marketplace and Open Source Organization[cite: 16, 18].</li>
+                [cite_start]<li>Optimized LookML projects to improve data modeling and reporting efficiency[cite: 17].</li>
+                [cite_start]<li>Interpreted Google and Meta ads data from BigQuery for analytics[cite: 19, 20].</li>
+                [cite_start]<li>Implemented Python scripts in Google Colab for synthetic data creation and administered GCP resources[cite: 21].</li>
+                [cite_start]<li>Built customized dashboards using Looker Studio[cite: 22].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">Looker Technical Solutions Representative → Specialist</span>
+                <span class="date">Sep 2022 - Aug 2024</span>
+            </div>
+            [cite_start]<div class="company">Infosys Technologies, Mexico (Remote) [cite: 23, 24, 25]</div>
+            <ul>
+                [cite_start]<li>Engaged with customers for technical troubleshooting and maintained a 90% satisfaction rate[cite: 30, 31].</li>
+                [cite_start]<li>Applied testing and debugging to SQL queries from PostgreSQL, Snowflake, and BigQuery[cite: 32].</li>
+                [cite_start]<li>Created BI content including dashboards and LookML projects with Git version control[cite: 33].</li>
+                [cite_start]<li>Developed LookML code with Liquid variables, derived tables, and persisted derived tables[cite: 34].</li>
+                [cite_start]<li>Implemented Looker's API via Python, TypeScript SDKs, and Embed SDK[cite: 35].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">Systems Engineer</span>
+                <span class="date">Feb 2022 - Sep 2022</span>
+            </div>
+            [cite_start]<div class="company">Infosys Technologies, Mexico (Remote) [cite: 36, 37, 38]</div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills & Tech Stack</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <strong>Languages</strong>
+                <span class="badge">Python</span> <span class="badge">LookML</span> <span class="badge">Liquid</span> 
+                [cite_start]<span class="badge">TypeScript</span> <span class="badge">Java</span> [cite: 55]
+            </div>
+            <div class="skill-category">
+                <strong>Cloud & DBs</strong>
+                <span class="badge">SQL</span> <span class="badge">BigQuery</span> <span class="badge">PostgreSQL</span> 
+                [cite_start]<span class="badge">GCP</span> <span class="badge">BigQueryML</span> <span class="badge">Cloud Storage</span> [cite: 59]
+            </div>
+            <div class="skill-category">
+                <strong>BI Tools</strong>
+                <span class="badge">Looker</span> <span class="badge">Looker Studio</span> 
+                [cite_start]<span class="badge">PowerBI</span> <span class="badge">Tableau</span> [cite: 61]
+            </div>
+            <div class="skill-category">
+                <strong>Languages (Human)</strong>
+                <span class="badge">English (Professional)</span> <span class="badge">Spanish (Native)</span> 
+                [cite_start]<span class="badge">French (Basic)</span> <span class="badge">Italian (Beginner)</span> [cite: 62]
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education & Certifications</h2>
+        <div class="education-item">
+            <div class="edu-header">
+                <strong>M.Sc. in Applied Artificial Intelligence</strong>
+                <span class="date">2026 - 2028</span>
+            </div>
+            [cite_start]<div>Tecnologico de Monterrey [cite: 52, 53]</div>
+        </div>
+        <div class="education-item">
+            <div class="edu-header">
+                <strong>B.Eng. in Mechatronics (Automation)</strong>
+                <span class="date">2016 - 2021</span>
+            </div>
+            [cite_start]<div>ITVER [cite: 40, 46]</div>
+        </div>
+        <div>
+            <strong>Certifications:</strong>
+            <ul>
+                [cite_start]<li>Google Associate Cloud Engineer (Valid 2025-2028) [cite: 45, 51]</li>
+                [cite_start]<li>Google Cloud Digital Leader (Valid 2025-2028) [cite: 44, 50]</li>
+                [cite_start]<li>DataCamp Data Engineer Career Track (2025) [cite: 43, 49]</li>
+                [cite_start]<li>DataCamp SQL Associate Certification (2025-2027) [cite: 42, 48]</li>
+                [cite_start]<li>Career Essentials in Data Analysis (Microsoft/LinkedIn) [cite: 41, 47]</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Ivan Valenzuela. Built with clean code and a love for data.
+    </footer>
+</div>
+
+</body>
+</html>
