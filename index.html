@@ -254,69 +254,6 @@
         </ul>
       </article>
     </div>
-
-    <div class="code-wrap">
-      <div class="code-head">
-        <h3 data-i18n="code.h">A taste of the code</h3>
-        <p class="note" data-i18n="code.note">Illustrative snippets written for this page, not production code.</p>
-      </div>
-      <div class="tabs" role="tablist" aria-label="Code examples" data-i18n-aria="aria.code">
-        <button type="button" role="tab" class="tab" id="tab-sql" aria-selected="true" aria-controls="panel-sql">BigQuery SQL</button>
-        <button type="button" role="tab" class="tab" id="tab-lookml" aria-selected="false" aria-controls="panel-lookml" tabindex="-1">LookML · PDT</button>
-        <button type="button" role="tab" class="tab" id="tab-py" aria-selected="false" aria-controls="panel-py" tabindex="-1">Python · Looker SDK</button>
-      </div>
-      <div class="panel" id="panel-sql" role="tabpanel" aria-labelledby="tab-sql">
-        <p class="panel-cap" data-i18n="code.sql.cap">Volume check: flag a day whose row count collapses versus its trailing average.</p>
-<pre><code data-lang="sql">WITH daily AS (
-  SELECT DATE(event_ts) AS load_date, COUNT(*) AS row_count
-  FROM `project.dataset.events`
-  WHERE DATE(event_ts) &gt;= DATE_SUB(CURRENT_DATE(), INTERVAL 14 DAY)
-  GROUP BY load_date
-)
-SELECT
-  load_date,
-  row_count,
-  ROUND(AVG(row_count) OVER w) AS trailing_7d_avg,
-  SAFE_DIVIDE(row_count, AVG(row_count) OVER w) &lt; 0.5 AS volume_alert
-FROM daily
-WINDOW w AS (ORDER BY load_date ROWS BETWEEN 7 PRECEDING AND 1 PRECEDING)
-ORDER BY load_date DESC;</code></pre>
-      </div>
-      <div class="panel" id="panel-lookml" role="tabpanel" aria-labelledby="tab-lookml" hidden>
-        <p class="panel-cap" data-i18n="code.lookml.cap">A Persistent Derived Table that unifies two ad platforms, rebuilt when the ETL finishes.</p>
-<pre><code data-lang="lookml">view: daily_ads_rollup {
-  derived_table: {
-    datagroup_trigger: daily_etl_complete
-    sql:
-      SELECT date, 'google_ads' AS channel, SUM(cost) AS cost
-      FROM `project.ads.google_ads_daily` GROUP BY 1
-      UNION ALL
-      SELECT date, 'meta_ads', SUM(spend)
-      FROM `project.ads.meta_ads_daily` GROUP BY 1 ;;
-  }
-
-  dimension: channel { type: string sql: ${TABLE}.channel ;; }
-  dimension_group: date { type: time timeframes: [date, week, month] sql: ${TABLE}.date ;; }
-  measure: cost { type: sum sql: ${TABLE}.cost ;; value_format_name: usd }
-}</code></pre>
-      </div>
-      <div class="panel" id="panel-py" role="tabpanel" aria-labelledby="tab-py" hidden>
-        <p class="panel-cap" data-i18n="code.py.cap">Run a Looker query programmatically through the SDK.</p>
-<pre><code data-lang="python">import looker_sdk
-from looker_sdk import models40 as models
-
-sdk = looker_sdk.init40()  # credentials come from env vars or looker.ini
-
-query = models.WriteQuery(
-    model="ecommerce",
-    view="orders",
-    fields=["orders.created_date", "orders.count"],
-    filters={"orders.created_date": "7 days"},
-)
-
-print(sdk.run_inline_query(result_format="csv", body=query))</code></pre>
-      </div>
-    </div>
   </div>
 </section>
 

@@ -1,4 +1,4 @@
-/* Portfolio behaviour: language (EN/ES), theme, nav, filters, code tabs, reveal-on-scroll.
+/* Portfolio behaviour: language (EN/ES), theme, nav, filters, reveal-on-scroll.
    English lives in the HTML (good for SEO / no-JS); Spanish lives in the dictionary below. */
 (function () {
   'use strict';
@@ -17,7 +17,7 @@
     'nav.approach': 'Método', 'nav.credentials': 'Credenciales', 'nav.contact': 'Contacto',
     'aria.lang': 'Idioma', 'aria.theme': 'Cambiar modo oscuro', 'aria.menu': 'Menú',
     'aria.flow': 'Cómo fluyen los datos en mi trabajo', 'aria.filter': 'Filtrar habilidades',
-    'aria.code': 'Ejemplos de código', 'aria.steps': 'Cómo atiendo un incidente de datos',
+    'aria.steps': 'Cómo atiendo un incidente de datos',
 
     'hero.eyebrow': 'Abierto a roles remotos · desde México',
     'hero.role': 'Analista e Ingeniero de Datos',
@@ -90,11 +90,6 @@
     'sk.6.t': 'IA aplicada y analítica predictiva',
     'sk.6.p': 'Hacia donde voy: combinar una base de datos confiable con modelos que predicen. Empecé con BigQuery ML y lo profundizo con la maestría.',
     'sk.ai': 'IA aplicada (maestría en curso)', 'sk.pred': 'Analítica predictiva',
-    'code.h': 'Una muestra de código',
-    'code.note': 'Fragmentos ilustrativos escritos para esta página, no código de producción.',
-    'code.sql.cap': 'Revisión de volumen: marca un día cuyo conteo de filas se desploma frente a su promedio reciente.',
-    'code.lookml.cap': 'Una tabla derivada persistente que unifica dos plataformas de anuncios y se reconstruye al terminar el ETL.',
-    'code.py.cap': 'Ejecutar una consulta de Looker de forma programática con el SDK.',
 
     'work.k': 'Proyectos destacados', 'work.h': 'Lo que he construido y operado',
     'work.note': 'Descritos a alto nivel. Aparecerá un enlace en cada tarjeta cuando exista una versión pública.',
@@ -236,47 +231,6 @@
       if (b.dataset.tier === 'all') grid.removeAttribute('data-filter'); else grid.setAttribute('data-filter', b.dataset.tier);
     });
   });
-
-  /* ---------- code tabs ---------- */
-  var tabs = [].slice.call(document.querySelectorAll('.tab'));
-  function selectTab(tab, focus) {
-    tabs.forEach(function (x) {
-      var on = x === tab;
-      x.setAttribute('aria-selected', String(on));
-      x.tabIndex = on ? 0 : -1;
-      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
-    });
-    if (focus) tab.focus();
-  }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { selectTab(tab); });
-    tab.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight') selectTab(tabs[(i + 1) % tabs.length], true);
-      if (e.key === 'ArrowLeft') selectTab(tabs[(i - 1 + tabs.length) % tabs.length], true);
-    });
-  });
-
-  /* ---------- tiny syntax highlighter ---------- */
-  var KW = {
-    sql: 'WITH|AS|SELECT|FROM|WHERE|GROUP|BY|ORDER|OVER|WINDOW|ROWS|BETWEEN|AND|PRECEDING|DESC|INTERVAL|DAY|UNION|ALL',
-    lookml: 'view|derived_table|datagroup_trigger|sql|dimension|dimension_group|measure|type|timeframes|value_format_name|string|time|sum|date|week|month|usd',
-    python: 'import|from|as|print'
-  };
-  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  function highlight(code, lg) {
-    var src = code.textContent, out = '', re;
-    var cm = lg === 'python' ? '#[^\\n]*' : '--[^\\n]*';
-    re = new RegExp('(' + cm + ')|(`[^`]*`|"[^"\\n]*"|\'[^\'\\n]*\')|(\\b(?:' + KW[lg] + ')\\b)|(\\b\\d+(?:\\.\\d+)?\\b)|(\\b[A-Za-z_][\\w.]*(?=\\())', lg === 'sql' ? 'gi' : 'g');
-    var last = 0, m;
-    while ((m = re.exec(src))) {
-      out += esc(src.slice(last, m.index));
-      var cls = m[1] ? 'tk-c' : m[2] ? 'tk-s' : m[3] ? 'tk-k' : m[4] ? 'tk-n' : 'tk-f';
-      out += '<span class="' + cls + '">' + esc(m[0]) + '</span>';
-      last = re.lastIndex;
-    }
-    code.innerHTML = out + esc(src.slice(last));
-  }
-  [].forEach.call(document.querySelectorAll('code[data-lang]'), function (c) { highlight(c, c.dataset.lang); });
 
   /* ---------- config-driven links (hidden when empty) ---------- */
   function showLink(el, url) { if (url) { el.href = url; el.hidden = false; } }
