@@ -1,277 +1,466 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ivan Valenzuela | Data & Looker Engineer</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --text-color: #f8fafc;
-            --accent-color: #38bdf8;
-            --secondary-bg: #1e293b;
-            --border-color: #334155;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        header {
-            text-align: center;
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 30px;
-            margin-bottom: 40px;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin: 0;
-            color: var(--accent-color);
-        }
-
-        .contact-info {
-            margin-top: 10px;
-            font-size: 0.9rem;
-            color: #94a3b8;
-        }
-
-        .contact-info a {
-            color: var(--accent-color);
-            text-decoration: none;
-        }
-
-        section {
-            margin-bottom: 40px;
-        }
-
-        h2 {
-            border-left: 4px solid var(--accent-color);
-            padding-left: 15px;
-            text-transform: uppercase;
-            font-size: 1.2rem;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-        }
-
-        .job, .education-item {
-            background: var(--secondary-bg);
-            padding: 20px;
-            border-radius: 8px;
-            margin-bottom: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        .job-header, .edu-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            flex-wrap: wrap;
-        }
-
-        .job-title {
-            font-weight: bold;
-            font-size: 1.1rem;
-            color: var(--accent-color);
-        }
-
-        .company {
-            font-style: italic;
-            color: #cbd5e1;
-        }
-
-        .date {
-            font-size: 0.85rem;
-            color: #94a3b8;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-top: 15px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-        }
-
-        .skill-category {
-            background: var(--secondary-bg);
-            padding: 15px;
-            border-radius: 8px;
-        }
-
-        .skill-category strong {
-            display: block;
-            margin-bottom: 10px;
-            color: var(--accent-color);
-        }
-
-        .badge {
-            display: inline-block;
-            background: var(--border-color);
-            padding: 4px 10px;
-            border-radius: 4px;
-            font-size: 0.8rem;
-            margin: 2px;
-        }
-
-        footer {
-            text-align: center;
-            font-size: 0.8rem;
-            color: #64748b;
-            margin-top: 60px;
-        }
-
-        @media (max-width: 600px) {
-            .job-header {
-                flex-direction: column;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivan Valenzuela — Data Analyst &amp; Engineer · BigQuery · Looker · GCP</title>
+<meta name="description" content="Data Analyst and Engineer working in Google's Extended Workforce. BigQuery, Looker/LookML, Looker Studio, Python and GCP pipelines. M.S. in Applied AI in progress. Remote, based in Mexico.">
+<meta name="author" content="Ivan Valenzuela">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1218" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ivanvalenzuel22.github.io/">
+<meta property="og:url" content="https://ivanvalenzuel22.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ivan Valenzuela — Data Analyst &amp; Engineer">
+<meta property="og:description" content="BigQuery, Looker/LookML, Looker Studio, Python and GCP pipelines. Google Cloud certified. M.S. in Applied AI in progress.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  /* Apply saved theme before first paint to avoid a flash */
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ivan Valenzuela",
+  "jobTitle": "Data Analyst & Engineer",
+  "email": "mailto:ivanvalenzuela23@outlook.com",
+  "url": "https://ivanvalenzuel22.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/ivan-valenzuela23", "https://github.com/ivanvalenzuel22"],
+  "address": { "@type": "PostalAddress", "addressCountry": "MX" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Instituto Tecnológico de Veracruz" },
+    { "@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey" }
+  ],
+  "knowsAbout": ["BigQuery", "Looker", "LookML", "Looker Studio", "Google Cloud Platform", "ETL/ELT pipelines", "SQL", "Python", "Data quality"],
+  "knowsLanguage": ["en", "es", "fr", "it"]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-<div class="container">
-    <header>
-        <h1>Ivan Valenzuela</h1>
-        <div class="contact-info">
-            Mexico | [cite_start]<a href="mailto:ivanvalenzuela23@outlook.com">ivanvalenzuela23@outlook.com</a> [cite: 1, 2]<br>
-            Phone: (+52) 229-320-1847 | [cite_start]LinkedIn: <a href="https://linkedin.com/in/ivan-valenzuela23">ivan-valenzuela23</a> [cite: 2]
+<header class="site-header" id="siteHeader">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Ivan Valenzuela — top">
+      <span class="brand-mark" aria-hidden="true">IV</span>
+      <span class="brand-name">Ivan Valenzuela</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#approach" data-i18n="nav.approach">Approach</a>
+      <a href="#credentials" data-i18n="nav.credentials">Credentials</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Language" data-i18n-aria="aria.lang">
+        <button type="button" class="seg-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="seg-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" data-i18n-aria="aria.theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="i-sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.42-1.42M4.92 19.08l1.42-1.42m0-11.32L4.92 4.92m14.16 14.16-1.42-1.42M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="i-moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav" data-i18n-aria="aria.menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Open to remote roles · based in Mexico</span></p>
+      <h1>Ivan Valenzuela</h1>
+      <p class="role" data-i18n="hero.role">Data Analyst &amp; Engineer</p>
+      <p class="tagline" data-i18n="hero.tagline">I keep data pipelines honest and turn BigQuery into decisions people can trust.</p>
+      <p class="lead" data-i18n="hero.lead">Four-plus years inside Google's Extended Workforce: debugging SQL across BigQuery, Snowflake and PostgreSQL, engineering Looker and Looker Studio solutions, and now monitoring production ELT/ETL pipelines as the first line of defense. Currently pursuing an M.S. in Applied AI to pair solid cloud data foundations with predictive analytics.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ivanvalenzuela23@outlook.com" data-i18n="hero.cta.contact">Get in touch</a>
+        <a class="btn" href="https://www.linkedin.com/in/ivan-valenzuela23" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="#experience" data-i18n="hero.cta.exp">See experience →</a>
+        <a class="btn ghost" href="#" id="cvBtn" hidden data-i18n="hero.cta.cv">Download CV</a>
+      </div>
+    </div>
+
+    <aside class="flow-card" aria-label="How data flows in my work" data-i18n-aria="aria.flow">
+      <p class="flow-title"><span data-i18n="flow.title">How I think about data flow</span></p>
+      <ol class="flow">
+        <li><span class="node-k" data-i18n="flow.1k">Sources</span><span class="node-v" data-i18n="flow.1v">Google Ads · Meta Ads · product events</span></li>
+        <li><span class="node-k" data-i18n="flow.2k">Ingest</span><span class="node-v" data-i18n="flow.2v">ELT / ETL jobs, monitored daily</span></li>
+        <li class="hot"><span class="node-k">BigQuery</span><span class="node-v" data-i18n="flow.3v">Warehouse · SQL · BigQuery ML</span></li>
+        <li><span class="node-k">LookML</span><span class="node-v" data-i18n="flow.4v">Governed semantic model · PDTs · Liquid</span></li>
+        <li><span class="node-k" data-i18n="flow.5k">Dashboards</span><span class="node-v" data-i18n="flow.5v">Looker · Looker Studio</span></li>
+      </ol>
+      <ul class="checks" aria-label="Quality checks">
+        <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="flow.c1">data arrival</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="flow.c2">row counts</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span> <span data-i18n="flow.c3">schema drift</span></li>
+      </ul>
+    </aside>
+  </div>
+
+  <div class="wrap">
+    <ul class="stats">
+      <li><span class="stat-n"><span id="yrs">4</span>+</span><span class="stat-l" data-i18n="stat.1">years in Google's Extended Workforce</span></li>
+      <li><span class="stat-n">90%+</span><span class="stat-l" data-i18n="stat.2">user satisfaction as Looker technical support</span></li>
+      <li><span class="stat-n">3</span><span class="stat-l" data-i18n="stat.3">SQL engines: BigQuery, Snowflake, PostgreSQL</span></li>
+      <li><span class="stat-n">2</span><span class="stat-l" data-i18n="stat.4">Google Cloud certifications</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="about.k">About</p><h2 data-i18n="about.h">Where raw data becomes something you can act on</h2></div>
+    <div class="about-grid">
+      <div class="prose">
+        <p data-i18n="about.p1">I started on the support side of Looker, helping customers untangle SQL and LookML across BigQuery, Snowflake and PostgreSQL. From there I moved into building: LookML models, Looker Blocks published in the official Marketplace, Looker Studio dashboards on Google Ads and Meta Ads data. Today I run the other half of the story — keeping production pipelines and BigQuery jobs healthy so those dashboards are right in the first place.</p>
+        <p data-i18n="about.p2">My Mechatronics background shows in how I work: I like systems that watch themselves, scripts that remove repetitive work, and checks that catch a problem before a stakeholder does.</p>
+        <p data-i18n="about.p3">Next, I'm completing an M.S. in Applied Artificial Intelligence at Tecnológico de Monterrey to bridge scalable cloud data architecture with predictive analytics.</p>
+      </div>
+      <dl class="facts">
+        <div><dt data-i18n="facts.now">Now</dt><dd data-i18n="facts.now.v">Data Analyst at GlobalLogic, for Google's Extended Workforce</dd></div>
+        <div><dt data-i18n="facts.core">Core stack</dt><dd>BigQuery · SQL · Looker / LookML · Looker Studio · Python</dd></div>
+        <div><dt data-i18n="facts.cert">Certified</dt><dd data-i18n="facts.cert.v">Google Cloud Associate Cloud Engineer &amp; Cloud Digital Leader</dd></div>
+        <div><dt data-i18n="facts.study">Studying</dt><dd data-i18n="facts.study.v">M.S. Applied AI · Tecnológico de Monterrey (2026–2028)</dd></div>
+        <div><dt data-i18n="facts.where">Based in</dt><dd data-i18n="facts.where.v">Mexico · remote-first, works with global teams</dd></div>
+        <div><dt data-i18n="facts.lang">Languages</dt><dd data-i18n="facts.lang.v">English (professional) · Spanish (native) · French · Italian</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section alt">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="exp.k">Experience</p><h2 data-i18n="exp.h">From supporting Looker to running production data</h2></div>
+    <ol class="timeline">
+
+      <li class="job current">
+        <div class="job-meta"><span class="job-date" data-i18n="exp.1.date">Apr 2025 – Present</span><span class="job-co">GlobalLogic · Remote</span></div>
+        <div class="job-body">
+          <h3 data-i18n="exp.1.t">Vendor / Data Analyst <small>Google's Extended Workforce</small></h3>
+          <ul>
+            <li data-i18n="exp.1.b1"><strong>Pipeline operations &amp; incident management.</strong> First line of defense on daily ELT/ETL workflows and high-throughput BigQuery jobs: spotting failures early, resolving SQL and ingestion-tool errors, and validating data arrival and quality to keep delivery on schedule.</li>
+            <li data-i18n="exp.1.b2"><strong>Automated cloud maintenance.</strong> Wrote scripts for region deployments, development-environment provisioning and recurring maintenance, plus automated data-quality checks such as row-count validation and schema-drift detection.</li>
+            <li data-i18n="exp.1.b3"><strong>Stakeholder analytics &amp; BI.</strong> Built product-tracking dashboards from BigQuery metadata; handled user access and permissions, feature requests, query troubleshooting and cross-system data discrepancies.</li>
+          </ul>
+          <p class="tags"><span>BigQuery</span><span>ELT/ETL</span><span>SQL</span><span>Python</span><span>GCP</span></p>
         </div>
-    </header>
+      </li>
 
-    <section id="experience">
-        <h2>Professional Experience</h2>
-
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Vendor/Data Engineering - Google's Extended Workforce</span>
-                <span class="date">Apr 2025 - Present</span>
-            </div>
-            [cite_start]<div class="company">GlobalLogic, Mexico (Remote) [cite: 4, 5, 6]</div>
-            <ul>
-                [cite_start]<li>Monitor, troubleshoot, and reprocess BigQuery data pipelines; trigger and validate changes using Python[cite: 7].</li>
-                [cite_start]<li>Modify pipeline definitions to add new data tracking, fields, and aggregations[cite: 8].</li>
-                [cite_start]<li>Perform data analysis to ensure correctness and validate SQL queries in BigQuery and Plx[cite: 9, 10].</li>
-                [cite_start]<li>Support and modify dashboards with Compute and Storage metadata of BigQuery[cite: 11].</li>
-                [cite_start]<li>Provide user support for data-related requests and feature enhancements[cite: 12].</li>
-            </ul>
+      <li class="job">
+        <div class="job-meta"><span class="job-date" data-i18n="exp.2.date">Aug 2024 – Mar 2025</span><span class="job-co">GlobalLogic · Remote</span></div>
+        <div class="job-body">
+          <h3 data-i18n="exp.2.t">Vendor / Looker Engineer <small>Google's Extended Workforce</small></h3>
+          <ul>
+            <li data-i18n="exp.2.b1"><strong>Optimized the Looker ecosystem.</strong> Refactored complex LookML projects to speed up queries and built custom open-source Looker Blocks published in the official Looker Marketplace.</li>
+            <li data-i18n="exp.2.b2"><strong>Cross-platform marketing analytics.</strong> Built production-ready Looker Studio dashboards that bring Google Ads and Meta Ads data together, modeled in BigQuery.</li>
+            <li data-i18n="exp.2.b3"><strong>Cloud administration &amp; synthetic data.</strong> Administered GCP resources and wrote Python scripts that generate synthetic data to simulate realistic environments and stress-test dashboards.</li>
+          </ul>
+          <p class="tags"><span>LookML</span><span>Looker Studio</span><span>BigQuery</span><span>Python</span><span>Looker Blocks</span></p>
         </div>
+      </li>
 
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Vendor/Looker Engineer - Google's Extended Workforce</span>
-                <span class="date">Sep 2024 - Mar 2025</span>
-            </div>
-            [cite_start]<div class="company">GlobalLogic, Mexico (Remote) [cite: 13, 14, 15]</div>
-            <ul>
-                [cite_start]<li>Developed and released Looker Blocks in the Official Looker Marketplace and Open Source Organization[cite: 16, 18].</li>
-                [cite_start]<li>Optimized LookML projects to improve data modeling and reporting efficiency[cite: 17].</li>
-                [cite_start]<li>Interpreted Google and Meta ads data from BigQuery for analytics[cite: 19, 20].</li>
-                [cite_start]<li>Implemented Python scripts in Google Colab for synthetic data creation and administered GCP resources[cite: 21].</li>
-                [cite_start]<li>Built customized dashboards using Looker Studio[cite: 22].</li>
-            </ul>
+      <li class="job">
+        <div class="job-meta"><span class="job-date" data-i18n="exp.3.date">Sep 2022 – Aug 2024</span><span class="job-co">Infosys Technologies · Remote</span></div>
+        <div class="job-body">
+          <h3 data-i18n="exp.3.t">Looker Technical Solutions Specialist <small>promoted from Representative · Google's Extended Workforce</small></h3>
+          <ul>
+            <li data-i18n="exp.3.b1"><strong>High-tier technical resolution.</strong> Advanced SQL debugging and multi-database support across BigQuery, Snowflake and PostgreSQL, sustaining a 90%+ customer satisfaction rate.</li>
+            <li data-i18n="exp.3.b2"><strong>LookML &amp; API development.</strong> Designed advanced LookML using Liquid templating and Persistent Derived Tables (PDTs); implemented Looker APIs and SDKs in Python and TypeScript to automate workflows.</li>
+            <li data-i18n="exp.3.b3"><strong>Version control &amp; collaboration.</strong> Managed Git-versioned reporting repositories and worked with cross-functional global teams to resolve production bugs.</li>
+          </ul>
+          <p class="tags"><span>LookML</span><span>Liquid</span><span>PDTs</span><span>Looker API/SDK</span><span>TypeScript</span><span>Snowflake</span><span>PostgreSQL</span><span>Git</span></p>
         </div>
+      </li>
 
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Looker Technical Solutions Representative → Specialist</span>
-                <span class="date">Sep 2022 - Aug 2024</span>
-            </div>
-            [cite_start]<div class="company">Infosys Technologies, Mexico (Remote) [cite: 23, 24, 25]</div>
-            <ul>
-                [cite_start]<li>Engaged with customers for technical troubleshooting and maintained a 90% satisfaction rate[cite: 30, 31].</li>
-                [cite_start]<li>Applied testing and debugging to SQL queries from PostgreSQL, Snowflake, and BigQuery[cite: 32].</li>
-                [cite_start]<li>Created BI content including dashboards and LookML projects with Git version control[cite: 33].</li>
-                [cite_start]<li>Developed LookML code with Liquid variables, derived tables, and persisted derived tables[cite: 34].</li>
-                [cite_start]<li>Implemented Looker's API via Python, TypeScript SDKs, and Embed SDK[cite: 35].</li>
-            </ul>
+      <li class="job">
+        <div class="job-meta"><span class="job-date" data-i18n="exp.4.date">Feb 2022 – Sep 2022</span><span class="job-co">Infosys Technologies · Remote</span></div>
+        <div class="job-body">
+          <h3 data-i18n="exp.4.t">Systems Engineer</h3>
+          <ul>
+            <li data-i18n="exp.4.b1">Supported enterprise system operations, environment configuration and workflow troubleshooting during initial technology onboarding and client engagements.</li>
+          </ul>
         </div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Systems Engineer</span>
-                <span class="date">Feb 2022 - Sep 2022</span>
-            </div>
-            [cite_start]<div class="company">Infosys Technologies, Mexico (Remote) [cite: 36, 37, 38]</div>
-        </div>
-    </section>
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="skills.k">Skills</p><h2 data-i18n="skills.h">What I use, and what I actually do with it</h2></div>
 
-    <section id="skills">
-        <h2>Skills & Tech Stack</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <strong>Languages</strong>
-                <span class="badge">Python</span> <span class="badge">LookML</span> <span class="badge">Liquid</span> 
-                [cite_start]<span class="badge">TypeScript</span> <span class="badge">Java</span> [cite: 55]
-            </div>
-            <div class="skill-category">
-                <strong>Cloud & DBs</strong>
-                <span class="badge">SQL</span> <span class="badge">BigQuery</span> <span class="badge">PostgreSQL</span> 
-                [cite_start]<span class="badge">GCP</span> <span class="badge">BigQueryML</span> <span class="badge">Cloud Storage</span> [cite: 59]
-            </div>
-            <div class="skill-category">
-                <strong>BI Tools</strong>
-                <span class="badge">Looker</span> <span class="badge">Looker Studio</span> 
-                [cite_start]<span class="badge">PowerBI</span> <span class="badge">Tableau</span> [cite: 61]
-            </div>
-            <div class="skill-category">
-                <strong>Languages (Human)</strong>
-                <span class="badge">English (Professional)</span> <span class="badge">Spanish (Native)</span> 
-                [cite_start]<span class="badge">French (Basic)</span> <span class="badge">Italian (Beginner)</span> [cite: 62]
-            </div>
-        </div>
-    </section>
+    <div class="filter" role="group" aria-label="Filter skills" data-i18n-aria="aria.filter">
+      <button type="button" class="chip-btn" data-tier="all" aria-pressed="true" data-i18n="skills.f.all">All</button>
+      <button type="button" class="chip-btn" data-tier="core" aria-pressed="false" data-i18n="skills.f.core">Daily drivers</button>
+      <button type="button" class="chip-btn" data-tier="working" aria-pressed="false" data-i18n="skills.f.working">Working knowledge</button>
+      <button type="button" class="chip-btn" data-tier="growing" aria-pressed="false" data-i18n="skills.f.growing">Growing</button>
+    </div>
 
-    <section id="education">
-        <h2>Education & Certifications</h2>
-        <div class="education-item">
-            <div class="edu-header">
-                <strong>M.Sc. in Applied Artificial Intelligence</strong>
-                <span class="date">2026 - 2028</span>
-            </div>
-            [cite_start]<div>Tecnologico de Monterrey [cite: 52, 53]</div>
-        </div>
-        <div class="education-item">
-            <div class="edu-header">
-                <strong>B.Eng. in Mechatronics (Automation)</strong>
-                <span class="date">2016 - 2021</span>
-            </div>
-            [cite_start]<div>ITVER [cite: 40, 46]</div>
-        </div>
-        <div>
-            <strong>Certifications:</strong>
-            <ul>
-                [cite_start]<li>Google Associate Cloud Engineer (Valid 2025-2028) [cite: 45, 51]</li>
-                [cite_start]<li>Google Cloud Digital Leader (Valid 2025-2028) [cite: 44, 50]</li>
-                [cite_start]<li>DataCamp Data Engineer Career Track (2025) [cite: 43, 49]</li>
-                [cite_start]<li>DataCamp SQL Associate Certification (2025-2027) [cite: 42, 48]</li>
-                [cite_start]<li>Career Essentials in Data Analysis (Microsoft/LinkedIn) [cite: 41, 47]</li>
-            </ul>
-        </div>
-    </section>
+    <div class="skill-grid">
+      <article class="card">
+        <h3 data-i18n="sk.1.t">Cloud data platform</h3>
+        <p data-i18n="sk.1.p">Building on and operating Google Cloud: BigQuery as the warehouse, Cloud Storage for landing data, and day-to-day GCP resource administration.</p>
+        <ul class="skill-list">
+          <li data-tier="core">BigQuery</li><li data-tier="core">GCP</li><li data-tier="working">Cloud Storage</li><li data-tier="working">Snowflake</li><li data-tier="working">PostgreSQL</li><li data-tier="working" data-i18n="sk.rel">Relational modeling</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-i18n="sk.2.t">Looker &amp; semantic modeling</h3>
+        <p data-i18n="sk.2.p">Turning messy tables into a governed model people can self-serve from: LookML, Liquid logic, PDTs, performance refactors and reusable Blocks.</p>
+        <ul class="skill-list">
+          <li data-tier="core">Looker</li><li data-tier="core">LookML</li><li data-tier="core">Liquid</li><li data-tier="core">PDTs</li><li data-tier="working">Looker API / SDK</li><li data-tier="working">Looker Blocks</li><li data-tier="working">YAML</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-i18n="sk.3.t">Pipelines &amp; reliability</h3>
+        <p data-i18n="sk.3.p">Monitoring ELT/ETL daily, triaging incidents, and automating the checks that prove the data landed correctly.</p>
+        <ul class="skill-list">
+          <li data-tier="core" data-i18n="sk.elt">ELT / ETL monitoring</li><li data-tier="core" data-i18n="sk.inc">Incident response</li><li data-tier="core" data-i18n="sk.dq">Data-quality validation</li><li data-tier="working" data-i18n="sk.drift">Schema-drift detection</li><li data-tier="working" data-i18n="sk.perf">Performance tuning</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-i18n="sk.4.t">BI &amp; data storytelling</h3>
+        <p data-i18n="sk.4.p">Dashboards that answer a question quickly, from marketing performance to product tracking, built for the people who will actually use them.</p>
+        <ul class="skill-list">
+          <li data-tier="core">Looker Studio</li><li data-tier="core">Looker</li><li data-tier="working">Power BI</li><li data-tier="working">Tableau</li><li data-tier="working">Google Sheets</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-i18n="sk.5.t">Programming &amp; automation</h3>
+        <p data-i18n="sk.5.p">Python and SQL as everyday tools; scripts for provisioning, deployments, synthetic data and API-driven Looker workflows.</p>
+        <ul class="skill-list">
+          <li data-tier="core">SQL</li><li data-tier="core">Python</li><li data-tier="working">Pandas</li><li data-tier="working">TypeScript</li><li data-tier="working">Git / GitHub</li><li data-tier="working" data-i18n="sk.infra">Infrastructure automation</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-i18n="sk.6.t">Applied AI &amp; predictive analytics</h3>
+        <p data-i18n="sk.6.p">Where I'm heading: pairing a dependable data foundation with models that predict. Started with BigQuery ML; deepening through my M.S.</p>
+        <ul class="skill-list">
+          <li data-tier="working">BigQuery ML</li><li data-tier="growing" data-i18n="sk.ai">Applied AI (M.S. in progress)</li><li data-tier="growing" data-i18n="sk.pred">Predictive analytics</li>
+        </ul>
+      </article>
+    </div>
 
-    <footer>
-        &copy; 2026 Ivan Valenzuela. Built with clean code and a love for data.
-    </footer>
-</div>
+    <div class="code-wrap">
+      <div class="code-head">
+        <h3 data-i18n="code.h">A taste of the code</h3>
+        <p class="note" data-i18n="code.note">Illustrative snippets written for this page, not production code.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Code examples" data-i18n-aria="aria.code">
+        <button type="button" role="tab" class="tab" id="tab-sql" aria-selected="true" aria-controls="panel-sql">BigQuery SQL</button>
+        <button type="button" role="tab" class="tab" id="tab-lookml" aria-selected="false" aria-controls="panel-lookml" tabindex="-1">LookML · PDT</button>
+        <button type="button" role="tab" class="tab" id="tab-py" aria-selected="false" aria-controls="panel-py" tabindex="-1">Python · Looker SDK</button>
+      </div>
+      <div class="panel" id="panel-sql" role="tabpanel" aria-labelledby="tab-sql">
+        <p class="panel-cap" data-i18n="code.sql.cap">Volume check: flag a day whose row count collapses versus its trailing average.</p>
+<pre><code data-lang="sql">WITH daily AS (
+  SELECT DATE(event_ts) AS load_date, COUNT(*) AS row_count
+  FROM `project.dataset.events`
+  WHERE DATE(event_ts) &gt;= DATE_SUB(CURRENT_DATE(), INTERVAL 14 DAY)
+  GROUP BY load_date
+)
+SELECT
+  load_date,
+  row_count,
+  ROUND(AVG(row_count) OVER w) AS trailing_7d_avg,
+  SAFE_DIVIDE(row_count, AVG(row_count) OVER w) &lt; 0.5 AS volume_alert
+FROM daily
+WINDOW w AS (ORDER BY load_date ROWS BETWEEN 7 PRECEDING AND 1 PRECEDING)
+ORDER BY load_date DESC;</code></pre>
+      </div>
+      <div class="panel" id="panel-lookml" role="tabpanel" aria-labelledby="tab-lookml" hidden>
+        <p class="panel-cap" data-i18n="code.lookml.cap">A Persistent Derived Table that unifies two ad platforms, rebuilt when the ETL finishes.</p>
+<pre><code data-lang="lookml">view: daily_ads_rollup {
+  derived_table: {
+    datagroup_trigger: daily_etl_complete
+    sql:
+      SELECT date, 'google_ads' AS channel, SUM(cost) AS cost
+      FROM `project.ads.google_ads_daily` GROUP BY 1
+      UNION ALL
+      SELECT date, 'meta_ads', SUM(spend)
+      FROM `project.ads.meta_ads_daily` GROUP BY 1 ;;
+  }
 
+  dimension: channel { type: string sql: ${TABLE}.channel ;; }
+  dimension_group: date { type: time timeframes: [date, week, month] sql: ${TABLE}.date ;; }
+  measure: cost { type: sum sql: ${TABLE}.cost ;; value_format_name: usd }
+}</code></pre>
+      </div>
+      <div class="panel" id="panel-py" role="tabpanel" aria-labelledby="tab-py" hidden>
+        <p class="panel-cap" data-i18n="code.py.cap">Run a Looker query programmatically through the SDK.</p>
+<pre><code data-lang="python">import looker_sdk
+from looker_sdk import models40 as models
+
+sdk = looker_sdk.init40()  # credentials come from env vars or looker.ini
+
+query = models.WriteQuery(
+    model="ecommerce",
+    view="orders",
+    fields=["orders.created_date", "orders.count"],
+    filters={"orders.created_date": "7 days"},
+)
+
+print(sdk.run_inline_query(result_format="csv", body=query))</code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section id="work" class="section alt">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="work.k">Selected work</p><h2 data-i18n="work.h">Things I've built and run</h2></div>
+    <p class="sec-note" data-i18n="work.note">Described at a high level. Links appear on a card once a public version exists.</p>
+    <div class="work-grid">
+      <article class="work" data-key="blocks">
+        <p class="work-k" data-i18n="work.1.k">Open source</p>
+        <h3 data-i18n="work.1.t">Looker Blocks in the Official Marketplace</h3>
+        <p data-i18n="work.1.p">Custom, reusable Looker Blocks published for the wider community, packaging proven modeling patterns so other teams can start from a working base.</p>
+        <p class="tags"><span>LookML</span><span>Looker Marketplace</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+      <article class="work" data-key="ads">
+        <p class="work-k" data-i18n="work.2.k">Marketing analytics</p>
+        <h3 data-i18n="work.2.t">Google Ads + Meta Ads dashboards</h3>
+        <p data-i18n="work.2.p">Production Looker Studio dashboards that put both ad platforms side by side, modeled in BigQuery so the numbers reconcile.</p>
+        <p class="tags"><span>Looker Studio</span><span>BigQuery</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+      <article class="work" data-key="guardrails">
+        <p class="work-k" data-i18n="work.3.k">Reliability</p>
+        <h3 data-i18n="work.3.t">Pipeline guardrails</h3>
+        <p data-i18n="work.3.p">Daily monitoring of ELT/ETL and BigQuery jobs with automated row-count validation and schema-drift detection, so issues surface before users notice.</p>
+        <p class="tags"><span>BigQuery</span><span>SQL</span><span>Python</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+      <article class="work" data-key="synthetic">
+        <p class="work-k" data-i18n="work.4.k">Testing</p>
+        <h3 data-i18n="work.4.t">Synthetic data generator</h3>
+        <p data-i18n="work.4.p">Python scripts that simulate realistic datasets to test and stress-test dashboards without touching real data.</p>
+        <p class="tags"><span>Python</span><span>Pandas</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+      <article class="work" data-key="automation">
+        <p class="work-k" data-i18n="work.5.k">Automation</p>
+        <h3 data-i18n="work.5.t">Looker API &amp; SDK workflows</h3>
+        <p data-i18n="work.5.p">Python and TypeScript integrations that automate repetitive Looker tasks, plus scripts for region deployments and dev-environment provisioning on GCP.</p>
+        <p class="tags"><span>Python</span><span>TypeScript</span><span>Looker API</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+      <article class="work" data-key="tracking">
+        <p class="work-k" data-i18n="work.6.k">Product analytics</p>
+        <h3 data-i18n="work.6.t">Product-tracking dashboards</h3>
+        <p data-i18n="work.6.p">Dashboards built on BigQuery metadata that give stakeholders a clear view of how data products are used and performing.</p>
+        <p class="tags"><span>BigQuery</span><span>Dashboards</span></p>
+        <a class="work-link" hidden target="_blank" rel="noopener"></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section id="approach" class="section">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="app.k">Approach</p><h2 data-i18n="app.h">How I work</h2></div>
+
+    <ol class="steps" aria-label="How I handle a data incident" data-i18n-aria="aria.steps">
+      <li><span class="step-n">1</span><strong data-i18n="step.1t">Detect</strong><span data-i18n="step.1p">Watch the daily runs; catch it first.</span></li>
+      <li><span class="step-n">2</span><strong data-i18n="step.2t">Triage</strong><span data-i18n="step.2p">Is it SQL, ingestion or the source?</span></li>
+      <li><span class="step-n">3</span><strong data-i18n="step.3t">Fix</strong><span data-i18n="step.3p">Resolve the root cause, not the symptom.</span></li>
+      <li><span class="step-n">4</span><strong data-i18n="step.4t">Validate</strong><span data-i18n="step.4p">Confirm arrival, row counts and quality.</span></li>
+      <li><span class="step-n">5</span><strong data-i18n="step.5t">Automate</strong><span data-i18n="step.5p">Script it so it never needs doing by hand again.</span></li>
+    </ol>
+
+    <div class="values">
+      <article class="card"><h3 data-i18n="val.1t">Attention to detail</h3><p data-i18n="val.1p">Row counts, schema changes and edge cases get checked on purpose, not by luck.</p></article>
+      <article class="card"><h3 data-i18n="val.2t">Clear communication</h3><p data-i18n="val.2p">Years of user-facing support taught me to explain a technical problem plainly, and keep people informed while I fix it.</p></article>
+      <article class="card"><h3 data-i18n="val.3t">Cross-functional collaboration</h3><p data-i18n="val.3p">Comfortable working with global teams across time zones to get production bugs resolved.</p></article>
+      <article class="card"><h3 data-i18n="val.4t">Ownership &amp; accountability</h3><p data-i18n="val.4p">If I'm the first line of defense, the problem is mine until the data is right again.</p></article>
+      <article class="card"><h3 data-i18n="val.5t">Results-driven</h3><p data-i18n="val.5p">I automate repetitive maintenance so time goes to work that moves the business.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section id="credentials" class="section alt">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker" data-i18n="cred.k">Credentials</p><h2 data-i18n="cred.h">Certifications, education &amp; languages</h2></div>
+    <div class="cred-grid">
+      <article class="card cred">
+        <p class="cred-date" data-i18n="cred.1.date">Oct 2025 – Oct 2028</p>
+        <h3>Google Cloud Associate Cloud Engineer</h3>
+        <p data-i18n="cred.1.p">Hands-on cloud engineering: deploying and operating applications and data on Google Cloud, managing resources, access (IAM) and monitoring.</p>
+      </article>
+      <article class="card cred">
+        <p class="cred-date" data-i18n="cred.2.date">Jul 2025 – Jul 2028</p>
+        <h3>Google Cloud Digital Leader</h3>
+        <p data-i18n="cred.2.p">Cloud fundamentals and how Google Cloud's data, analytics and AI products create business value.</p>
+      </article>
+      <article class="card cred">
+        <p class="cred-date" data-i18n="cred.3.date">2026 – 2028 · in progress</p>
+        <h3 data-i18n="cred.3.t">M.S. in Applied Artificial Intelligence</h3>
+        <p>Tecnológico de Monterrey</p>
+      </article>
+      <article class="card cred">
+        <p class="cred-date" data-i18n="cred.4.date">Completed</p>
+        <h3 data-i18n="cred.4.t">B.Eng. in Mechatronics, minor in Automation</h3>
+        <p>Instituto Tecnológico de Veracruz (ITVER)</p>
+      </article>
+    </div>
+
+    <h3 class="sub" data-i18n="lang.h">Spoken languages</h3>
+    <ul class="langs">
+      <li><span data-i18n="lang.en">English</span><em data-i18n="lang.en.l">Professional proficiency</em><i class="dots" data-n="4" aria-hidden="true"></i></li>
+      <li><span data-i18n="lang.es">Spanish</span><em data-i18n="lang.es.l">Native</em><i class="dots" data-n="5" aria-hidden="true"></i></li>
+      <li><span data-i18n="lang.fr">French</span><em data-i18n="lang.fr.l">Basic</em><i class="dots" data-n="2" aria-hidden="true"></i></li>
+      <li><span data-i18n="lang.it">Italian</span><em data-i18n="lang.it.l">Beginner</em><i class="dots" data-n="1" aria-hidden="true"></i></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section contact">
+  <div class="wrap">
+    <div class="contact-card">
+      <p class="kicker" data-i18n="contact.k">Contact</p>
+      <h2 data-i18n="contact.h">Let's talk about your data.</h2>
+      <p class="lead" data-i18n="contact.p">I'm looking for remote Data Analyst, Analytics Engineer and BI roles where BigQuery, Looker and a strong data-quality mindset matter. The best way to reach me is email or LinkedIn.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ivanvalenzuela23@outlook.com">ivanvalenzuela23@outlook.com</a>
+        <button type="button" class="btn" id="copyBtn" data-i18n="contact.copy">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/ivan-valenzuela23" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#" id="ghBtn" target="_blank" rel="noopener" hidden>GitHub</a>
+      </div>
+      <p class="sr-only" role="status" aria-live="polite" id="copyStatus"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <p>© <span id="year">2026</span> Ivan Valenzuela</p>
+    <p data-i18n="foot.p">Built with plain HTML, CSS and JavaScript · hosted on GitHub Pages</p>
+    <a href="#top" data-i18n="foot.top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
